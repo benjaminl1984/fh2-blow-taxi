@@ -1,0 +1,281 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "hotkey.Accept.label"
+msgid "Take job / cancel"
+msgstr "Auftrag annehmen / abbrechen"
+
+msgctxt "hotkey.Next.label"
+msgid "Next entry"
+msgstr "Nächster Eintrag"
+
+msgctxt "hotkey.Phone.label"
+msgid "Burner phone open/close"
+msgstr "Wegwerfhandy auf/zu"
+
+msgctxt "page.App.description"
+msgid "Take jobs with the controller; your level."
+msgstr "Aufträge mit dem Controller annehmen; dein Level."
+
+msgctxt "page.App.label"
+msgid "Blow Taxi (jobs)"
+msgstr "Blow Taxi (Aufträge)"
+
+msgctxt "row.AutoNavigation.description"
+msgid "Sets the game's GPS to each supplier and buyer."
+msgstr "Setzt das GPS des Spiels automatisch auf Lieferant und Kunde."
+
+msgctxt "row.AutoNavigation.label"
+msgid "Auto GPS"
+msgstr "Navigation automatisch"
+
+msgctxt "row.Device.description"
+msgid "Phone, slim Edge phone or tablet."
+msgstr "Handy, schmales Edge-Handy oder Tablet."
+
+msgctxt "row.Device.label"
+msgid "Device"
+msgstr "Gerät"
+
+msgctxt "row.Language.choice.0"
+msgid "Game"
+msgstr "Spiel"
+
+msgctxt "row.Language.description"
+msgid "The mod's texts."
+msgstr "Die Texte der Mod."
+
+msgctxt "row.Language.label"
+msgid "Language"
+msgstr "Sprache"
+
+msgctxt "row.Pay.description"
+msgid "How much the jobs pay, in real game credits."
+msgstr "Wie viel die Aufträge zahlen, in echten Spiel-Credits."
+
+msgctxt "row.Pay.label"
+msgid "Pay"
+msgstr "Bezahlung"
+
+msgctxt "row.PhoneStyle.description"
+msgid "The burner phone's look."
+msgstr "Das Aussehen des Wegwerfhandys."
+
+msgctxt "row.PhoneStyle.label"
+msgid "Phone design"
+msgstr "Handy-Design"
+
+msgctxt "row.Police.choice.0"
+msgid "Relaxed"
+msgstr "Entspannt"
+
+msgctxt "row.Police.choice.1"
+msgid "Normal"
+msgstr "Normal"
+
+msgctxt "row.Police.choice.2"
+msgid "Hard"
+msgstr "Hart"
+
+msgctxt "row.Police.description"
+msgid "How many checkpoints and patrols there are, how quickly the heat rises and how fast the police chase you."
+msgstr "Wie viele Kontrollen und Streifen es gibt, wie schnell die Heat steigt und wie schnell die Polizei dich jagt."
+
+msgctxt "row.Police.label"
+msgid "Police"
+msgstr "Polizei"
+
+msgctxt "row.RidePanel.description"
+msgid "While a job runs: speed limit, G-meter, heat, time and the goods' condition, bottom right."
+msgstr "Während eines Auftrags: Tempolimit, G-Meter, Heat, Zeit und Zustand der Ware, unten rechts."
+
+msgctxt "row.RidePanel.label"
+msgid "Panel by the speedometer"
+msgstr "Panel am Tacho"
+
+msgctxt "row.Sounds.choice.0"
+msgid "Off"
+msgstr "Aus"
+
+msgctxt "row.Sounds.choice.1"
+msgid "Quiet"
+msgstr "Leise"
+
+msgctxt "row.Sounds.choice.2"
+msgid "Normal"
+msgstr "Normal"
+
+msgctxt "row.Sounds.choice.3"
+msgid "Loud"
+msgstr "Laut"
+
+msgctxt "row.Sounds.description"
+msgid "Siren, police radio, handoff, level up, payout. Own WAVs: put them in BlowTaxi\\sounds."
+msgstr "Sirene, Polizeifunk, Übergabe, Level-Up, Bezahlung. Eigene WAVs: in BlowTaxi\\sounds legen."
+
+msgctxt "row.Sounds.label"
+msgid "Mod sounds"
+msgstr "Mod-Geräusche"
+
+msgctxt "row.SpeedWarning.description"
+msgid "A tone when you go over the local limit with goods on board."
+msgstr "Ein Ton, wenn du mit Ware an Bord schneller als erlaubt fährst."
+
+msgctxt "row.SpeedWarning.label"
+msgid "Speed warning tones"
+msgstr "Tempo-Warnton"
+
+msgctxt "row.TimeLimit.choice.0"
+msgid "Relaxed"
+msgstr "Locker"
+
+msgctxt "row.TimeLimit.choice.1"
+msgid "Normal"
+msgstr "Normal"
+
+msgctxt "row.TimeLimit.choice.2"
+msgid "Strict"
+msgstr "Streng"
+
+msgctxt "row.TimeLimit.description"
+msgid "How much time the buyers give you."
+msgstr "Wie viel Zeit dir die Kunden geben."
+
+msgctxt "row.TimeLimit.label"
+msgid "Time limits"
+msgstr "Zeitlimits"
+msgctxt "row.Siren.description"
+msgid "The siren in a chase and at raids, and the police radio crackle. Off: silent, the pop-ups stay."
+msgstr "Die Sirene bei Verfolgungen und Razzien und das Knacken des Polizeifunks. Aus: still, die Hinweise bleiben."
+
+msgctxt "row.Siren.label"
+msgid "Siren & police radio"
+msgstr "Sirene & Polizeifunk"
+
+
+msgctxt "row.TripEffect.label"
+msgid "High effect"
+msgstr "Rausch-Effekt"
+
+msgctxt "row.TripEffect.description"
+msgid "Colours and waves over the picture after consuming; more units, a stronger effect. Borderless or windowed mode."
+msgstr "Farben und Wellen über dem Bild nach dem Konsum; mehr Einheiten, stärkerer Effekt. Randloser oder Fenstermodus."
+
+msgctxt "row.TripEffect.choice.0"
+msgid "Off"
+msgstr "Aus"
+
+msgctxt "row.TripEffect.choice.1"
+msgid "Soft"
+msgstr "Sanft"
+
+msgctxt "row.TripEffect.choice.2"
+msgid "Normal"
+msgstr "Normal"
+
+msgctxt "row.TripEffect.choice.3"
+msgid "Strong"
+msgstr "Stark"
+
+msgctxt "row.TelemetryCsv.label"
+msgid "Telemetry CSV"
+msgstr "Telemetrie-CSV"
+
+msgctxt "row.TelemetryCsv.description"
+msgid "Writes BlowTaxi\\telemetry\\*.csv (10 per second) for fh2_telemetrie.html: car ID, speed, drift, g, position."
+msgstr "Schreibt BlowTaxi\\telemetry\\*.csv (10 pro Sekunde) für fh2_telemetrie.html: Car-ID, Tempo, Drift, g, Position."
+
+msgctxt "row.Difficulty.label"
+msgid "Difficulty"
+msgstr "Schwierigkeit"
+
+msgctxt "row.Difficulty.description"
+msgid "How fast the heat rises, how many patrols, how hard escapes and raids are; harder pays more and gives more XP."
+msgstr "Wie schnell die Heat steigt, wie viele Streifen, wie schwer Flucht und Razzien sind; schwerer zahlt mehr und gibt mehr XP."
+
+msgctxt "row.Difficulty.choice.0"
+msgid "Relaxed"
+msgstr "Entspannt"
+
+msgctxt "row.Difficulty.choice.1"
+msgid "Normal"
+msgstr "Normal"
+
+msgctxt "row.Difficulty.choice.2"
+msgid "Hard"
+msgstr "Hart"
+
+msgctxt "row.Difficulty.choice.3"
+msgid "Nightmare"
+msgstr "Albtraum"
+
+msgctxt "row.SpeedLimits.label"
+msgid "Speed limits"
+msgstr "Tempolimits"
+
+msgctxt "row.SpeedLimits.description"
+msgid "Off: speed never draws heat. Generous: 20 km/h more. Strict: 10 less and almost no leeway. Seeds and chemicals never have a limit."
+msgstr "Aus: Tempo bringt nie Heat. Großzügig: 20 km/h mehr. Streng: 10 weniger und kaum Toleranz. Samen und Chemie haben nie ein Limit."
+
+msgctxt "row.SpeedLimits.choice.0"
+msgid "Off"
+msgstr "Aus"
+
+msgctxt "row.SpeedLimits.choice.1"
+msgid "Generous (+20)"
+msgstr "Großzügig (+20)"
+
+msgctxt "row.SpeedLimits.choice.2"
+msgid "Normal"
+msgstr "Normal"
+
+msgctxt "row.SpeedLimits.choice.3"
+msgid "Strict (-10)"
+msgstr "Streng (-10)"
+
+msgctxt "hotkey.Prev.label"
+msgid "Previous entry"
+msgstr "Vorheriger Eintrag"
+
+msgctxt "hotkey.Back.label"
+msgid "Back"
+msgstr "Zurück"
+
+msgctxt "hotkey.TabLeft.label"
+msgid "Tab to the left"
+msgstr "Tab nach links"
+
+msgctxt "hotkey.TabRight.label"
+msgid "Tab to the right"
+msgstr "Tab nach rechts"
+
+msgctxt "hotkey.Foot.label"
+msgid "Get out / in (with Gripline: its walk key)"
+msgstr "Aussteigen / einsteigen (mit Gripline: dessen Lauftaste)"
+
+msgctxt "row.Wipe.choice.0"
+msgid "No"
+msgstr "Nein"
+
+msgctxt "row.Wipe.choice.1"
+msgid "Yes, delete now"
+msgstr "Ja, jetzt löschen"
+
+msgctxt "row.WipeSave.label"
+msgid "Delete the save"
+msgstr "Spielstand löschen"
+
+msgctxt "row.WipeSave.description"
+msgid "Career, levels, cars' levels, empire, businesses and logbook start from zero. Settings and keys stay."
+msgstr "Karriere, Level, Auto-Level, Imperium, Geschäfte und Logbuch fangen bei null an. Einstellungen und Tasten bleiben."
+
+msgctxt "row.WipeTele.label"
+msgid "Delete the telemetry"
+msgstr "Telemetrie löschen"
+
+msgctxt "row.WipeTele.description"
+msgid "Deletes BlowTaxi\\telemetry\\*.csv and the cars' telemetry, records and distances by purpose."
+msgstr "Löscht BlowTaxi\\telemetry\\*.csv und die Telemetrie, Rekorde und Strecken nach Zweck der Autos."
