@@ -118,3 +118,111 @@ However, the current version has not yet been tested in the actual game.
 Licensed under GPL-3.0.
 
 Based on Horizon Transit by Flenkii and Claude. Also utilizes the FH2 Mod Platform and Azimuth.
+
+# Blow Taxi 4.0 – Forza Horizon 2 Mod
+
+**Blow Taxi 4.0** ist eine umfangreiche Courier-, Business- und Career-Modifikation für **Forza Horizon 2 (PC)**. Die Mod erweitert das freie Fahren um ein eigenständiges Karriere- und Wirtschaftssystem, in dem Spieler Lieferaufträge absolvieren, Unternehmen aufbauen, Fahrzeuge spezialisieren, Immobilien verwalten und ihr eigenes Netzwerk entwickeln können.
+
+Das Projekt basiert auf Horizon Transit und nutzt Azimuth sowie die FH2 Mod Platform.
+
+## Features
+
+### 🚕 Courier- und Auftragssystem
+- Verschiedene Liefer- und Transportaufträge
+- Illegale und legale Transportmissionen
+- Unterschiedliche Schwierigkeitsgrade
+- Dynamische Lieferstrecken mit bis zu 32 km
+- Zeit-, Geschwindigkeits- und Qualitätsbewertungen
+- Polizeiverfolgungen und Fahndungssystem
+- Spezielle Aufträge mit Fahrzeuganforderungen
+- Dead-Drop-Missionen und Übergaben zu Fuß
+
+### 🏙️ Open-World-Wirtschaft und Unternehmen
+- 56 Unternehmen an verschiedenen Orten der Spielwelt
+- Aufbau eines eigenen Unternehmensnetzwerks
+- Legale Einnahmequellen und Dienstleistungen
+- Eigene Immobilien, Lagerhäuser, Farmen und Labore
+- Ausbau von Gebäuden bis Level 5
+- Verwaltung von Warenbeständen und Lagerkapazitäten
+- Lokale Märkte mit unterschiedlichen Nachfragewerten
+- Individuelle Preisgestaltung für Waren und Verkaufsgebiete
+
+### 🚗 Fahrzeugentwicklung und individuelle Karriere
+- Fahrzeugbezogene Level bis Level 1000
+- Zehn individuelle Fahrzeugfähigkeiten
+- Eigenständige Talentbäume für jedes Fahrzeug
+- Spezialisierungen für Geschwindigkeit, Drift, Ausdauer, Tarnung und Flucht
+- Fahrzeugabhängige Auftragsanforderungen
+- Fahrzeugstatistiken und Leistungsrekorde
+- Erfassung von gefahrenen Kilometern und Fahrzeiten
+- Unterscheidung zwischen freien Fahrten, Aufträgen und Verfolgungsfahrten
+- Realistische Fahrzeugnamen für 353 Fahrzeuge
+
+### 📱 Smartphone und Benutzeroberfläche
+- Umfangreiches Ingame-Smartphone
+- Zehn verschiedene Bereiche
+- Stadt-, Geschäfts-, Markt- und Casino-Funktionen
+- Fahrzeugübersichten und Talentverwaltung
+- Auftragsverwaltung und Statistiken
+- Karten- und Routenübersichten
+- Maus-, Tastatur- und Controller-Unterstützung
+- Individuell belegbare Steuerung
+
+### 📖 Story und Charaktere
+- Story-Kampagne mit 18 Kapiteln
+- Dialoge und Ereignisse mit verschiedenen Charakteren
+- Eigene Gang mit bis zu 40 Mitgliedern
+- Rivalisierende Gangs und Gebietskämpfe
+- VIP-Veranstaltungen und besondere Begegnungen
+- Verschiedene Schwierigkeitsgrade
+
+### 🎰 Casino
+Ein vollständig integriertes Casino-System mit:
+- Spielautomaten
+- Blackjack
+- Rubbellosen
+- Lotto 6 aus 49
+- Roulette
+- Würfelduellen
+
+Alle Einsätze und Gewinne verwenden ausschließlich die Spielwährung.
+
+### 📊 Telemetrie und Statistiken
+- Fahrzeugbezogene Fahrstatistiken
+- Durchschnitts- und Höchstgeschwindigkeit
+- Beschleunigungs- und Bremswerte
+- Quer- und Längsbeschleunigung
+- Driftwinkel und Driftzeiten
+- Individuelle Fahrzeugrekorde
+- Auftragsprotokoll mit Zeit, Strecke, Fahrzeug und Belohnung
+- CSV-Export für Excel und externe Auswertung
+- Separate Telemetrieaufzeichnungen
+
+### ⚙️ Technische Informationen
+- Version: 4.0
+- Plattform: Forza Horizon 2 PC
+- Mod-Loader: Azimuth 1.0.4
+- Voraussetzung: FH2 Mod Platform 2.9.0
+- Programmiersprache: C
+- Build-System: Python und Zig
+- Lizenz: GPL-3.0
+- Sprache dieser Version: Englisch
+
+### Installation
+
+1. Forza Horizon 2 (Version 1.0.0.64) installieren.
+2. Azimuth 1.0.4 und FH2 Mod Platform 2.9.0 einrichten.
+3. `BlowTaxi.dll` in den Ordner `fh2-mods` neben `azimuth.exe` kopieren.
+4. Spiel starten und mit F6 das Smartphone öffnen.
+
+Die Mod speichert ihre Daten unter `Azimuth\BlowTaxi\`.
+
+### Projektstatus
+
+Blow Taxi 4.0 verfügt über umfangreiche automatische Tests. Laut Projektbeschreibung sind 73.101 automatische Prüfungen erfolgreich. Die aktuelle Version wurde allerdings noch nicht im tatsächlichen Spiel getestet.
+
+### Lizenz und Credits
+
+GPL-3.0.
+
+Basierend auf Horizon Transit von Flenkii und Claude. Verwendet außerdem die FH2 Mod Platform und Azimuth.
